@@ -1,7 +1,5 @@
 RAG App - Detailed Project Report
 
-Author: [Your Name]
-Date: [Current Date]
 
 
 1) Executive Summary
@@ -228,5 +226,6 @@ A: Rapid, transparent prototyping with a clean UX and straightforward deployment
 17) Conclusion
 
 This RAG system prioritizes retrieval quality, reliability, and explainability. Hybrid chunking and retrieval, second-stage reranking, and transparent diagnostics create a dependable foundation for answering questions grounded in local PDFs, with optional web fallback. The solution is portable, Windows-friendly, and designed to be demonstrable in interviews, emphasizing both engineering rigor and product usability.
+
 
 
