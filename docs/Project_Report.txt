@@ -1,0 +1,232 @@
+RAG App - Detailed Project Report
+
+Author: [Your Name]
+Date: [Current Date]
+
+
+1) Executive Summary
+
+This project delivers a production-ready, local-first Retrieval-Augmented Generation (RAG) system with a Streamlit UI, hybrid document chunking and retrieval, optional internet fallback, and a flexible local LLM layer. It emphasizes high retrieval precision through a hybrid retriever (dense + lexical), Reciprocal Rank Fusion (RRF), and a second-stage reranker (MMR or Cross-Encoder), producing grounded, cited answers from uploaded PDFs. Diagnostics, logging, and performance tuning controls are built-in for transparency, debugging, and demonstration.
+
+
+2) Objectives and Key Requirements
+
+- Support multiple PDF uploads with reliable text extraction
+- Robust chunking that balances recall and precision (hybrid strategy)
+- High-quality retrieval: hybrid (dense + TF‑IDF) + RRF + reranker (MMR/Cross-Encoder)
+- Local LLM generation with anti-repetition, detailed/concise controls
+- Internet search fallback for out-of-domain questions
+- Monitoring, logging, and diagnostics to validate groundedness
+- Windows-friendly deployment (no native build requirements by default)
+
+
+3) Architecture Overview
+
+Components:
+- UI: Streamlit app (`app.py`) with uploads, settings, QA, diagnostics, and monitoring
+- Ingestion: `rag/ingestion.py` (PyMuPDF)
+- Chunking: `rag/chunking.py` (hybrid: paragraphs + sentence windows)
+- Embeddings: `rag/embeddings.py` (Sentence-Transformers all‑MiniLM‑L6‑v2)
+- Vector Store: `rag/vectorstore.py` (Chroma if available; otherwise numpy + TF‑IDF)
+- Retrieval: `rag/retriever.py` (dense + lexical hybrid with RRF; rerank via MMR or Cross‑Encoder)
+- LLM: `rag/llm.py` (GPT4All/llama.cpp or extractive fallback; anti‑repetition decoding; answer length/style controls)
+- Web: `rag/web_search.py` (DuckDuckGo + requests + BeautifulSoup)
+- Cache: `rag/cache.py` (diskcache)
+- Logging: `rag/logger.py` (rotating file logs)
+
+Data & State:
+- `data/uploads/`: user PDFs
+- `data/chroma/`: vector persistence (or numpy store directory)
+- `logs/app.log`: rotating logs
+- `.cache/`: diskcache for last answer, etc.
+
+
+4) End-to-End Data Flow
+
+1. PDFs uploaded via UI → saved to `data/uploads/`.
+2. Ingestion extracts per-page text with PyMuPDF; per-page char counts logged.
+3. Hybrid Chunking:
+   - Coarse: paragraphs grouped up to max_tokens (≈480) with small overlap (≈40) for coherence.
+   - Fine: sentence-level sliding windows (window=4, stride=3) trimmed to small chunk tokens (≈160).
+   - Deduplication by normalized text to avoid redundancy.
+4. Embeddings generated for all chunks using all‑MiniLM‑L6‑v2 (CPU‑friendly); stored as normalized float32 for fast cosine similarity.
+5. Vector store persists: dense embeddings + (fallback store) TF‑IDF lexical index for keyword matching.
+6. Query Pipeline:
+   - Dense retrieval by embedding similarity (cosine).
+   - Lexical retrieval by TF‑IDF similarity.
+   - Reciprocal Rank Fusion merges rankings to improve recall/precision.
+   - Reranking stage: MMR (diversity vs relevance) or Cross‑Encoder for pairwise re-scoring.
+   - Citations deduplicated by (source, page) to remove repeated items.
+7. Prompt construction with retrieved context → LLM generation (detailed/concise style; target sentence control).
+8. Anti‑repetition post-processing and groundedness scoring (answer vs context embedding similarity).
+9. Optional internet fallback (if low similarity or empty results) → web scrape + summarize with citations.
+
+
+5) Algorithms and Design Choices
+
+5.1 Hybrid Chunking (Paragraph + Sentences)
+- Paragraph chunks preserve coherence and longer context.
+- Sentence sliding windows capture fine-grained details and increase recall for specific queries.
+- Deduplication prevents duplicate hits and reduces prompt bloat.
+
+5.2 Hybrid Retrieval
+- Dense (semantic) + Lexical (TF‑IDF) improve robustness:
+  - Dense handles paraphrased queries.
+  - Lexical ensures precision for exact terminology.
+
+5.3 Reciprocal Rank Fusion (RRF)
+- Combines independent rankings using scores like 1 / (k + rank) to avoid overfitting to one modality.
+
+5.4 Reranking
+- MMR (Maximal Marginal Relevance): balances relevance (to query) vs diversity (reducing redundancy). Tuned via λ.
+- Cross‑Encoder (optional): sentence‑transformers cross-encoder re-scores (better precision, more latency).
+
+5.5 LLM Generation
+- Local by design: GPT4All (no downloads in restricted networks) or llama.cpp when configured.
+- Anti‑repetition controls: decode parameters (top_k, top_p, repeat_penalty), strict prompt instructions, and a cleaning step that removes near-duplicate lines and question echoes.
+- Answer style: “detailed/concise” + target sentence count drive token budget and context block limits.
+
+
+6) Performance Optimizations
+
+- Embeddings persisted as normalized float32, avoiding runtime normalization over the corpus.
+- Candidate pool size (20–40) supplies breadth; second-stage rerank refines quality.
+- Hybrid chunk parameters tuned (window=4, stride=3) to control index size and speed.
+- Citations + context deduped by (source, page) to shrink prompts and reduce LLM latency.
+- Diagnostics panels enable profiling of extraction, chunking, and retrieval to guide adjustments.
+
+
+7) Quality Controls and Groundedness
+
+- Similarity threshold filters low-scoring chunks.
+- Deduplication prevents repeating the same source/page.
+- Groundedness score: cosine similarity between answer embedding and centroid of context embeddings (heuristic sanity check).
+- Required citations from retrieved chunks (for local PDFs) to keep answers grounded.
+
+
+8) Internet Fallback (Optional)
+
+- When local context is insufficient (no chunks or max score below threshold), the app can prompt to use web search.
+- DuckDuckGo search → fetch top pages with requests + BeautifulSoup → summarize via the same LLM pipeline (without local citations).
+
+
+9) Diagnostics and Monitoring
+
+- Diagnostics Panel:
+  - PDF Extraction Overview (pages, avg/min/max chars per page)
+  - Chunking Preview (inspect first few chunks for a selected PDF)
+  - Test Retrieval (run retrieval with threshold=0, show scores/snippets)
+- Monitoring Panel:
+  - Vector DB document count, history length
+  - Last cached answer metadata
+  - Recent logs (tail of `logs/app.log`)
+
+
+10) Security and Privacy
+
+- Local-first architecture; no external LLM calls required.
+- Internet fallback uses basic HTTP GET; respect robots.txt and site terms.
+- Avoid uploading sensitive PDFs; data is stored locally (`data/uploads/`).
+- No API keys required.
+
+
+11) Configuration Summary
+
+Sidebar Controls:
+- Collection name
+- Internet fallback toggle
+- Retrieval: top‑k, similarity threshold, mode (hybrid/dense/lexical), rerank (mmr/cross‑encoder/none), MMR λ, candidate pool size
+- LLM: backend, GPT4All model filename or llama.cpp path, answer style, target sentences
+- Maintenance: Clear Vector DB, Clear Cache, Clear Logs; Log viewer
+
+Files:
+- `.streamlit/config.toml` for port/config
+- `requirements.txt` (Windows‑friendly, avoids native builds by default)
+
+
+12) Setup & Run
+
+Windows (PowerShell):
+
+  py -m venv .venv
+  .\.venv\Scripts\Activate.ps1
+  python -m pip install --upgrade pip
+  pip install -r requirements.txt
+  streamlit run app.py
+
+macOS/Linux (bash):
+
+  python3 -m venv .venv
+  source .venv/bin/activate
+  python -m pip install --upgrade pip
+  pip install -r requirements.txt
+  streamlit run app.py
+
+Optional:
+- Place GPT4All model under %USERPROFILE%\.cache\gpt4all\ (Windows) or ~/.cache/gpt4all (Unix).
+- Provide llama.cpp GGUF path if using llama.cpp backend.
+
+
+13) Demo Walkthrough (Suggested Script for Interview)
+
+1. Start app; show sidebar settings (retrieval mode: hybrid; rerank: mmr; λ=0.5; candidate pool=30).
+2. Upload 2–3 PDFs. Show “Upload and Ingest” success counters.
+3. Diagnostics → Scan PDFs: highlight per-page characters (avoid scanned-only PDFs).
+4. Diagnostics → Chunking Preview: show first chunks; explain hybrid approach.
+5. Ask a precise question present in a PDF → observe top‑k, citations, and Top sources summary.
+6. Increase target sentences to 10–12; show a more detailed synthesized answer.
+7. Ask an out‑of‑scope question → app prompts/uses internet fallback → show summarized external answer.
+8. Monitoring → show logs and vector DB count.
+9. Tweak retrieval: try cross‑encoder rerank; explain latency/quality tradeoff.
+10. Clear vector DB, upload again briefly (optional) to demonstrate re-indexing speed.
+
+
+14) Limitations and Future Work
+
+- OCR for scanned PDFs: documented; can be integrated with Tesseract/pdf2image as needed.
+- Cross‑encoder reranking is slower; could cache or adopt lighter rerankers.
+- No RLHF for output grading; could add self-checking or multi-pass verification.
+- No UI for per‑document weighting or filtering; possible enhancement.
+- ChromaDB disabled by default for Windows build simplicity; can be re-enabled with build tools.
+
+
+15) Key Files and Why They Matter
+
+- `app.py`: orchestration and UX (knobs for retrieval, rerank, answer length; diagnostics; monitoring).
+- `rag/chunking.py`: hybrid chunking for best recall without losing coherence.
+- `rag/retriever.py`: hybrid retrieval + RRF + rerank; this is central to quality.
+- `rag/vectorstore.py`: normalized float32 dense matrix + TF‑IDF; speed and precision without native compilers.
+- `rag/llm.py`: decoding controls and anti-repetition; extractive fallback for restricted networks; answer length control.
+- `rag/web_search.py`: web fallback to avoid “no answer” dead ends.
+- `docs/`: talks to interviewers: architecture, configuration, performance, troubleshooting, OCR, deployment.
+
+
+16) Interview Talking Points (Q&A)
+
+Q: Why hybrid retrieval?
+A: Dense alone may miss exact terminology; lexical alone fails on paraphrases. Hybrid + RRF integrates both strengths; reranking further improves final set quality.
+
+Q: Why MMR or Cross‑Encoder rerank?
+A: MMR balances relevance and diversity to avoid redundant chunks. Cross‑Encoder achieves better precision by scoring (query, doc) pairs; used when latency budget allows.
+
+Q: How do you prevent model hallucination?
+A: Enforce citation usage; ground answers in retrieved chunks; show groundedness score; provide diagnostics; allow thresholds and reranking to filter poor context.
+
+Q: How do you scale performance?
+A: Normalize embeddings once; limit context blocks; tune chunking stride/window; expand candidate pool only when needed; optional hardware acceleration for embeddings/LLM.
+
+Q: What if PDFs are scans?
+A: Add OCR step (documented). Diagnostics reveals pages with near-zero text, prompting OCR workflow.
+
+Q: What is the fallback when model downloads fail (e.g., SSL interception)?
+A: Downloads disabled; relies on local GPT4All models, or llama.cpp; otherwise falls back to extractive mode ensuring the app remains functional.
+
+Q: Why Streamlit?
+A: Rapid, transparent prototyping with a clean UX and straightforward deployment; ideal for demos and assessments.
+
+
+17) Conclusion
+
+This RAG system prioritizes retrieval quality, reliability, and explainability. Hybrid chunking and retrieval, second-stage reranking, and transparent diagnostics create a dependable foundation for answering questions grounded in local PDFs, with optional web fallback. The solution is portable, Windows-friendly, and designed to be demonstrable in interviews, emphasizing both engineering rigor and product usability.
+
+

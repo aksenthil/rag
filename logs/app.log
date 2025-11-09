@@ -1,0 +1,288 @@
+2025-11-09 21:51:47,661 [INFO] __main__: Saved upload: C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf
+2025-11-09 21:51:47,679 [INFO] rag.ingestion: Page 1 of 1761047429697.pdf has 1832 chars
+2025-11-09 21:51:47,682 [INFO] rag.ingestion: Page 2 of 1761047429697.pdf has 2186 chars
+2025-11-09 21:51:47,684 [INFO] rag.ingestion: Page 3 of 1761047429697.pdf has 1850 chars
+2025-11-09 21:51:47,686 [INFO] rag.ingestion: Page 4 of 1761047429697.pdf has 2036 chars
+2025-11-09 21:51:47,694 [INFO] rag.ingestion: Page 5 of 1761047429697.pdf has 1630 chars
+2025-11-09 21:51:47,704 [INFO] rag.ingestion: Page 6 of 1761047429697.pdf has 1665 chars
+2025-11-09 21:51:47,709 [INFO] rag.ingestion: Page 7 of 1761047429697.pdf has 1566 chars
+2025-11-09 21:51:47,714 [INFO] rag.ingestion: Page 8 of 1761047429697.pdf has 1362 chars
+2025-11-09 21:51:47,717 [INFO] rag.ingestion: Page 9 of 1761047429697.pdf has 1611 chars
+2025-11-09 21:51:47,719 [INFO] rag.ingestion: Page 10 of 1761047429697.pdf has 1734 chars
+2025-11-09 21:51:47,725 [INFO] rag.ingestion: Page 11 of 1761047429697.pdf has 1789 chars
+2025-11-09 21:51:47,728 [INFO] rag.ingestion: Page 12 of 1761047429697.pdf has 924 chars
+2025-11-09 21:51:47,729 [INFO] rag.ingestion: Extracted text from C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf (12 pages)
+2025-11-09 21:51:47,730 [INFO] rag.chunking: Document 1761047429697.pdf page 1: 34 paragraphs -> 1 chunks
+2025-11-09 21:51:47,732 [INFO] rag.chunking: Document 1761047429697.pdf page 2: 40 paragraphs -> 1 chunks
+2025-11-09 21:51:47,733 [INFO] rag.chunking: Document 1761047429697.pdf page 3: 34 paragraphs -> 1 chunks
+2025-11-09 21:51:47,735 [INFO] rag.chunking: Document 1761047429697.pdf page 4: 38 paragraphs -> 1 chunks
+2025-11-09 21:51:47,737 [INFO] rag.chunking: Document 1761047429697.pdf page 5: 34 paragraphs -> 1 chunks
+2025-11-09 21:51:47,739 [INFO] rag.chunking: Document 1761047429697.pdf page 6: 43 paragraphs -> 1 chunks
+2025-11-09 21:51:47,741 [INFO] rag.chunking: Document 1761047429697.pdf page 7: 39 paragraphs -> 1 chunks
+2025-11-09 21:51:47,742 [INFO] rag.chunking: Document 1761047429697.pdf page 8: 40 paragraphs -> 1 chunks
+2025-11-09 21:51:47,743 [INFO] rag.chunking: Document 1761047429697.pdf page 9: 36 paragraphs -> 1 chunks
+2025-11-09 21:51:47,744 [INFO] rag.chunking: Document 1761047429697.pdf page 10: 35 paragraphs -> 1 chunks
+2025-11-09 21:51:47,745 [INFO] rag.chunking: Document 1761047429697.pdf page 11: 36 paragraphs -> 1 chunks
+2025-11-09 21:51:47,745 [INFO] rag.chunking: Document 1761047429697.pdf page 12: 18 paragraphs -> 1 chunks
+2025-11-09 21:51:47,746 [INFO] rag.chunking: Total chunks created for 1761047429697.pdf: 12
+2025-11-09 21:51:47,757 [INFO] rag.chunking: Hybrid chunking created 12 coarse + 156 fine = 168 unique chunks for 1761047429697.pdf
+2025-11-09 21:51:49,062 [INFO] __main__: Saved upload: C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf
+2025-11-09 21:51:49,143 [INFO] rag.ingestion: Page 1 of 1761047429697.pdf has 1832 chars
+2025-11-09 21:51:49,163 [INFO] rag.ingestion: Page 2 of 1761047429697.pdf has 2186 chars
+2025-11-09 21:51:49,170 [INFO] rag.ingestion: Page 3 of 1761047429697.pdf has 1850 chars
+2025-11-09 21:51:49,182 [INFO] rag.ingestion: Page 4 of 1761047429697.pdf has 2036 chars
+2025-11-09 21:51:49,221 [INFO] rag.ingestion: Page 5 of 1761047429697.pdf has 1630 chars
+2025-11-09 21:51:49,244 [INFO] rag.ingestion: Page 6 of 1761047429697.pdf has 1665 chars
+2025-11-09 21:51:49,275 [INFO] rag.ingestion: Page 7 of 1761047429697.pdf has 1566 chars
+2025-11-09 21:51:49,308 [INFO] rag.ingestion: Page 8 of 1761047429697.pdf has 1362 chars
+2025-11-09 21:51:49,344 [INFO] rag.ingestion: Page 9 of 1761047429697.pdf has 1611 chars
+2025-11-09 21:51:49,379 [INFO] rag.ingestion: Page 10 of 1761047429697.pdf has 1734 chars
+2025-11-09 21:51:49,395 [INFO] rag.ingestion: Page 11 of 1761047429697.pdf has 1789 chars
+2025-11-09 21:51:49,421 [INFO] rag.ingestion: Page 12 of 1761047429697.pdf has 924 chars
+2025-11-09 21:51:49,443 [INFO] rag.ingestion: Extracted text from C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf (12 pages)
+2025-11-09 21:51:49,449 [INFO] rag.chunking: Document 1761047429697.pdf page 1: 34 paragraphs -> 1 chunks
+2025-11-09 21:51:49,452 [INFO] rag.chunking: Document 1761047429697.pdf page 2: 40 paragraphs -> 1 chunks
+2025-11-09 21:51:49,455 [INFO] rag.chunking: Document 1761047429697.pdf page 3: 34 paragraphs -> 1 chunks
+2025-11-09 21:51:49,456 [INFO] rag.chunking: Document 1761047429697.pdf page 4: 38 paragraphs -> 1 chunks
+2025-11-09 21:51:49,459 [INFO] rag.chunking: Document 1761047429697.pdf page 5: 34 paragraphs -> 1 chunks
+2025-11-09 21:51:49,462 [INFO] rag.chunking: Document 1761047429697.pdf page 6: 43 paragraphs -> 1 chunks
+2025-11-09 21:51:49,465 [INFO] rag.chunking: Document 1761047429697.pdf page 7: 39 paragraphs -> 1 chunks
+2025-11-09 21:51:49,478 [INFO] rag.chunking: Document 1761047429697.pdf page 8: 40 paragraphs -> 1 chunks
+2025-11-09 21:51:49,505 [INFO] rag.chunking: Document 1761047429697.pdf page 9: 36 paragraphs -> 1 chunks
+2025-11-09 21:51:49,515 [INFO] rag.chunking: Document 1761047429697.pdf page 10: 35 paragraphs -> 1 chunks
+2025-11-09 21:51:49,521 [INFO] rag.chunking: Document 1761047429697.pdf page 11: 36 paragraphs -> 1 chunks
+2025-11-09 21:51:49,535 [INFO] rag.chunking: Document 1761047429697.pdf page 12: 18 paragraphs -> 1 chunks
+2025-11-09 21:51:49,566 [INFO] rag.chunking: Total chunks created for 1761047429697.pdf: 12
+2025-11-09 21:51:49,594 [INFO] rag.chunking: Hybrid chunking created 12 coarse + 156 fine = 168 unique chunks for 1761047429697.pdf
+2025-11-09 21:52:01,875 [INFO] rag.vectorstore: TF-IDF index built with 8344 documents and 8873 terms
+2025-11-09 21:52:03,865 [INFO] rag.vectorstore: TF-IDF index built with 8512 documents and 8873 terms
+2025-11-09 21:52:04,044 [INFO] __main__: Ingested 1761047429697.pdf: 168 chunks
+2025-11-09 21:52:05,788 [INFO] __main__: Ingested 1761047429697.pdf: 168 chunks
+2025-11-09 21:52:08,789 [INFO] __main__: Saved upload: C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf
+2025-11-09 21:52:08,798 [INFO] rag.ingestion: Page 1 of 1761047429697.pdf has 1832 chars
+2025-11-09 21:52:08,802 [INFO] rag.ingestion: Page 2 of 1761047429697.pdf has 2186 chars
+2025-11-09 21:52:08,807 [INFO] rag.ingestion: Page 3 of 1761047429697.pdf has 1850 chars
+2025-11-09 21:52:08,814 [INFO] rag.ingestion: Page 4 of 1761047429697.pdf has 2036 chars
+2025-11-09 21:52:08,815 [INFO] rag.ingestion: Page 5 of 1761047429697.pdf has 1630 chars
+2025-11-09 21:52:08,826 [INFO] rag.ingestion: Page 6 of 1761047429697.pdf has 1665 chars
+2025-11-09 21:52:08,831 [INFO] rag.ingestion: Page 7 of 1761047429697.pdf has 1566 chars
+2025-11-09 21:52:08,834 [INFO] rag.ingestion: Page 8 of 1761047429697.pdf has 1362 chars
+2025-11-09 21:52:08,836 [INFO] rag.ingestion: Page 9 of 1761047429697.pdf has 1611 chars
+2025-11-09 21:52:08,839 [INFO] rag.ingestion: Page 10 of 1761047429697.pdf has 1734 chars
+2025-11-09 21:52:08,845 [INFO] rag.ingestion: Page 11 of 1761047429697.pdf has 1789 chars
+2025-11-09 21:52:08,850 [INFO] rag.ingestion: Page 12 of 1761047429697.pdf has 924 chars
+2025-11-09 21:52:08,852 [INFO] rag.ingestion: Extracted text from C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf (12 pages)
+2025-11-09 21:52:08,855 [INFO] rag.chunking: Document 1761047429697.pdf page 1: 34 paragraphs -> 1 chunks
+2025-11-09 21:52:08,859 [INFO] rag.chunking: Document 1761047429697.pdf page 2: 40 paragraphs -> 1 chunks
+2025-11-09 21:52:08,859 [INFO] rag.chunking: Document 1761047429697.pdf page 3: 34 paragraphs -> 1 chunks
+2025-11-09 21:52:08,860 [INFO] rag.chunking: Document 1761047429697.pdf page 4: 38 paragraphs -> 1 chunks
+2025-11-09 21:52:08,864 [INFO] rag.chunking: Document 1761047429697.pdf page 5: 34 paragraphs -> 1 chunks
+2025-11-09 21:52:08,867 [INFO] rag.chunking: Document 1761047429697.pdf page 6: 43 paragraphs -> 1 chunks
+2025-11-09 21:52:08,868 [INFO] rag.chunking: Document 1761047429697.pdf page 7: 39 paragraphs -> 1 chunks
+2025-11-09 21:52:08,869 [INFO] rag.chunking: Document 1761047429697.pdf page 8: 40 paragraphs -> 1 chunks
+2025-11-09 21:52:08,872 [INFO] rag.chunking: Document 1761047429697.pdf page 9: 36 paragraphs -> 1 chunks
+2025-11-09 21:52:08,875 [INFO] rag.chunking: Document 1761047429697.pdf page 10: 35 paragraphs -> 1 chunks
+2025-11-09 21:52:08,877 [INFO] rag.chunking: Document 1761047429697.pdf page 11: 36 paragraphs -> 1 chunks
+2025-11-09 21:52:08,878 [INFO] rag.chunking: Document 1761047429697.pdf page 12: 18 paragraphs -> 1 chunks
+2025-11-09 21:52:08,879 [INFO] rag.chunking: Total chunks created for 1761047429697.pdf: 12
+2025-11-09 21:52:08,890 [INFO] rag.chunking: Hybrid chunking created 12 coarse + 156 fine = 168 unique chunks for 1761047429697.pdf
+2025-11-09 21:52:15,836 [INFO] rag.vectorstore: TF-IDF index built with 168 documents and 2761 terms
+2025-11-09 21:52:15,929 [INFO] __main__: Ingested 1761047429697.pdf: 168 chunks
+2025-11-09 21:52:28,989 [INFO] __main__: Saved upload: C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf
+2025-11-09 21:52:29,003 [INFO] rag.ingestion: Page 1 of 1761047429697.pdf has 1832 chars
+2025-11-09 21:52:29,007 [INFO] rag.ingestion: Page 2 of 1761047429697.pdf has 2186 chars
+2025-11-09 21:52:29,010 [INFO] rag.ingestion: Page 3 of 1761047429697.pdf has 1850 chars
+2025-11-09 21:52:29,015 [INFO] rag.ingestion: Page 4 of 1761047429697.pdf has 2036 chars
+2025-11-09 21:52:29,019 [INFO] rag.ingestion: Page 5 of 1761047429697.pdf has 1630 chars
+2025-11-09 21:52:29,023 [INFO] rag.ingestion: Page 6 of 1761047429697.pdf has 1665 chars
+2025-11-09 21:52:29,026 [INFO] rag.ingestion: Page 7 of 1761047429697.pdf has 1566 chars
+2025-11-09 21:52:29,028 [INFO] rag.ingestion: Page 8 of 1761047429697.pdf has 1362 chars
+2025-11-09 21:52:29,031 [INFO] rag.ingestion: Page 9 of 1761047429697.pdf has 1611 chars
+2025-11-09 21:52:29,036 [INFO] rag.ingestion: Page 10 of 1761047429697.pdf has 1734 chars
+2025-11-09 21:52:29,038 [INFO] rag.ingestion: Page 11 of 1761047429697.pdf has 1789 chars
+2025-11-09 21:52:29,040 [INFO] rag.ingestion: Page 12 of 1761047429697.pdf has 924 chars
+2025-11-09 21:52:29,041 [INFO] rag.ingestion: Extracted text from C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf (12 pages)
+2025-11-09 21:52:29,042 [INFO] rag.chunking: Document 1761047429697.pdf page 1: 34 paragraphs -> 1 chunks
+2025-11-09 21:52:29,043 [INFO] rag.chunking: Document 1761047429697.pdf page 2: 40 paragraphs -> 1 chunks
+2025-11-09 21:52:29,045 [INFO] rag.chunking: Document 1761047429697.pdf page 3: 34 paragraphs -> 1 chunks
+2025-11-09 21:52:29,046 [INFO] rag.chunking: Document 1761047429697.pdf page 4: 38 paragraphs -> 1 chunks
+2025-11-09 21:52:29,046 [INFO] rag.chunking: Document 1761047429697.pdf page 5: 34 paragraphs -> 1 chunks
+2025-11-09 21:52:29,048 [INFO] rag.chunking: Document 1761047429697.pdf page 6: 43 paragraphs -> 1 chunks
+2025-11-09 21:52:29,050 [INFO] rag.chunking: Document 1761047429697.pdf page 7: 39 paragraphs -> 1 chunks
+2025-11-09 21:52:29,051 [INFO] rag.chunking: Document 1761047429697.pdf page 8: 40 paragraphs -> 1 chunks
+2025-11-09 21:52:29,052 [INFO] rag.chunking: Document 1761047429697.pdf page 9: 36 paragraphs -> 1 chunks
+2025-11-09 21:52:29,052 [INFO] rag.chunking: Document 1761047429697.pdf page 10: 35 paragraphs -> 1 chunks
+2025-11-09 21:52:29,054 [INFO] rag.chunking: Document 1761047429697.pdf page 11: 36 paragraphs -> 1 chunks
+2025-11-09 21:52:29,054 [INFO] rag.chunking: Document 1761047429697.pdf page 12: 18 paragraphs -> 1 chunks
+2025-11-09 21:52:29,054 [INFO] rag.chunking: Total chunks created for 1761047429697.pdf: 12
+2025-11-09 21:52:29,062 [INFO] rag.chunking: Hybrid chunking created 12 coarse + 156 fine = 168 unique chunks for 1761047429697.pdf
+2025-11-09 21:52:50,995 [INFO] rag.vectorstore: TF-IDF index built with 336 documents and 2761 terms
+2025-11-09 21:52:51,114 [INFO] __main__: Ingested 1761047429697.pdf: 168 chunks
+2025-11-09 21:52:56,923 [INFO] __main__: Saved upload: C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf
+2025-11-09 21:52:56,933 [INFO] rag.ingestion: Page 1 of 1761047429697.pdf has 1832 chars
+2025-11-09 21:52:56,935 [INFO] rag.ingestion: Page 2 of 1761047429697.pdf has 2186 chars
+2025-11-09 21:52:56,937 [INFO] rag.ingestion: Page 3 of 1761047429697.pdf has 1850 chars
+2025-11-09 21:52:56,940 [INFO] rag.ingestion: Page 4 of 1761047429697.pdf has 2036 chars
+2025-11-09 21:52:56,942 [INFO] rag.ingestion: Page 5 of 1761047429697.pdf has 1630 chars
+2025-11-09 21:52:56,949 [INFO] rag.ingestion: Page 6 of 1761047429697.pdf has 1665 chars
+2025-11-09 21:52:56,953 [INFO] rag.ingestion: Page 7 of 1761047429697.pdf has 1566 chars
+2025-11-09 21:52:56,957 [INFO] rag.ingestion: Page 8 of 1761047429697.pdf has 1362 chars
+2025-11-09 21:52:56,959 [INFO] rag.ingestion: Page 9 of 1761047429697.pdf has 1611 chars
+2025-11-09 21:52:56,962 [INFO] rag.ingestion: Page 10 of 1761047429697.pdf has 1734 chars
+2025-11-09 21:52:56,963 [INFO] rag.ingestion: Page 11 of 1761047429697.pdf has 1789 chars
+2025-11-09 21:52:56,966 [INFO] rag.ingestion: Page 12 of 1761047429697.pdf has 924 chars
+2025-11-09 21:52:56,971 [INFO] rag.ingestion: Extracted text from C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf (12 pages)
+2025-11-09 21:52:56,973 [INFO] rag.chunking: Document 1761047429697.pdf page 1: 34 paragraphs -> 1 chunks
+2025-11-09 21:52:56,974 [INFO] rag.chunking: Document 1761047429697.pdf page 2: 40 paragraphs -> 1 chunks
+2025-11-09 21:52:56,975 [INFO] rag.chunking: Document 1761047429697.pdf page 3: 34 paragraphs -> 1 chunks
+2025-11-09 21:52:56,976 [INFO] rag.chunking: Document 1761047429697.pdf page 4: 38 paragraphs -> 1 chunks
+2025-11-09 21:52:56,977 [INFO] rag.chunking: Document 1761047429697.pdf page 5: 34 paragraphs -> 1 chunks
+2025-11-09 21:52:56,978 [INFO] rag.chunking: Document 1761047429697.pdf page 6: 43 paragraphs -> 1 chunks
+2025-11-09 21:52:56,979 [INFO] rag.chunking: Document 1761047429697.pdf page 7: 39 paragraphs -> 1 chunks
+2025-11-09 21:52:56,980 [INFO] rag.chunking: Document 1761047429697.pdf page 8: 40 paragraphs -> 1 chunks
+2025-11-09 21:52:56,981 [INFO] rag.chunking: Document 1761047429697.pdf page 9: 36 paragraphs -> 1 chunks
+2025-11-09 21:52:56,982 [INFO] rag.chunking: Document 1761047429697.pdf page 10: 35 paragraphs -> 1 chunks
+2025-11-09 21:52:56,983 [INFO] rag.chunking: Document 1761047429697.pdf page 11: 36 paragraphs -> 1 chunks
+2025-11-09 21:52:56,986 [INFO] rag.chunking: Document 1761047429697.pdf page 12: 18 paragraphs -> 1 chunks
+2025-11-09 21:52:56,987 [INFO] rag.chunking: Total chunks created for 1761047429697.pdf: 12
+2025-11-09 21:52:56,995 [INFO] rag.chunking: Hybrid chunking created 12 coarse + 156 fine = 168 unique chunks for 1761047429697.pdf
+2025-11-09 21:53:01,771 [INFO] rag.vectorstore: TF-IDF index built with 504 documents and 2761 terms
+2025-11-09 21:53:01,878 [INFO] __main__: Ingested 1761047429697.pdf: 168 chunks
+2025-11-09 21:53:01,925 [INFO] rag.vectorstore: Numpy store query: corpus=504 x 384, vec_dim=384
+2025-11-09 21:53:01,927 [INFO] rag.retriever: Top raw scores: 0.862, 0.862, 0.862, 0.697, 0.697
+2025-11-09 21:53:01,927 [INFO] rag.retriever: Retrieved 20 chunks (max_score=0.862)
+2025-11-09 21:53:01,931 [INFO] rag.retriever: Top raw scores: 0.345, 0.345, 0.345, 0.130, 0.130
+2025-11-09 21:53:01,932 [INFO] rag.retriever: Retrieved 20 chunks (max_score=0.345)
+2025-11-09 21:53:01,933 [INFO] rag.retriever: Hybrid RRF merged 20 dense + 20 lexical into 5
+2025-11-09 21:53:48,008 [INFO] __main__: Saved upload: C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf
+2025-11-09 21:53:48,023 [INFO] rag.ingestion: Page 1 of 1761047429697.pdf has 1832 chars
+2025-11-09 21:53:48,028 [INFO] rag.ingestion: Page 2 of 1761047429697.pdf has 2186 chars
+2025-11-09 21:53:48,035 [INFO] rag.ingestion: Page 3 of 1761047429697.pdf has 1850 chars
+2025-11-09 21:53:48,039 [INFO] rag.ingestion: Page 4 of 1761047429697.pdf has 2036 chars
+2025-11-09 21:53:48,041 [INFO] rag.ingestion: Page 5 of 1761047429697.pdf has 1630 chars
+2025-11-09 21:53:48,048 [INFO] rag.ingestion: Page 6 of 1761047429697.pdf has 1665 chars
+2025-11-09 21:53:48,050 [INFO] rag.ingestion: Page 7 of 1761047429697.pdf has 1566 chars
+2025-11-09 21:53:48,054 [INFO] rag.ingestion: Page 8 of 1761047429697.pdf has 1362 chars
+2025-11-09 21:53:48,055 [INFO] rag.ingestion: Page 9 of 1761047429697.pdf has 1611 chars
+2025-11-09 21:53:48,057 [INFO] rag.ingestion: Page 10 of 1761047429697.pdf has 1734 chars
+2025-11-09 21:53:48,060 [INFO] rag.ingestion: Page 11 of 1761047429697.pdf has 1789 chars
+2025-11-09 21:53:48,063 [INFO] rag.ingestion: Page 12 of 1761047429697.pdf has 924 chars
+2025-11-09 21:53:48,068 [INFO] rag.ingestion: Extracted text from C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf (12 pages)
+2025-11-09 21:53:48,069 [INFO] rag.chunking: Document 1761047429697.pdf page 1: 34 paragraphs -> 1 chunks
+2025-11-09 21:53:48,070 [INFO] rag.chunking: Document 1761047429697.pdf page 2: 40 paragraphs -> 1 chunks
+2025-11-09 21:53:48,070 [INFO] rag.chunking: Document 1761047429697.pdf page 3: 34 paragraphs -> 1 chunks
+2025-11-09 21:53:48,071 [INFO] rag.chunking: Document 1761047429697.pdf page 4: 38 paragraphs -> 1 chunks
+2025-11-09 21:53:48,072 [INFO] rag.chunking: Document 1761047429697.pdf page 5: 34 paragraphs -> 1 chunks
+2025-11-09 21:53:48,073 [INFO] rag.chunking: Document 1761047429697.pdf page 6: 43 paragraphs -> 1 chunks
+2025-11-09 21:53:48,073 [INFO] rag.chunking: Document 1761047429697.pdf page 7: 39 paragraphs -> 1 chunks
+2025-11-09 21:53:48,075 [INFO] rag.chunking: Document 1761047429697.pdf page 8: 40 paragraphs -> 1 chunks
+2025-11-09 21:53:48,077 [INFO] rag.chunking: Document 1761047429697.pdf page 9: 36 paragraphs -> 1 chunks
+2025-11-09 21:53:48,078 [INFO] rag.chunking: Document 1761047429697.pdf page 10: 35 paragraphs -> 1 chunks
+2025-11-09 21:53:48,079 [INFO] rag.chunking: Document 1761047429697.pdf page 11: 36 paragraphs -> 1 chunks
+2025-11-09 21:53:48,081 [INFO] rag.chunking: Document 1761047429697.pdf page 12: 18 paragraphs -> 1 chunks
+2025-11-09 21:53:48,083 [INFO] rag.chunking: Total chunks created for 1761047429697.pdf: 12
+2025-11-09 21:53:48,091 [INFO] rag.chunking: Hybrid chunking created 12 coarse + 156 fine = 168 unique chunks for 1761047429697.pdf
+2025-11-09 21:53:51,507 [INFO] rag.vectorstore: TF-IDF index built with 672 documents and 2761 terms
+2025-11-09 21:53:51,607 [INFO] __main__: Ingested 1761047429697.pdf: 168 chunks
+2025-11-09 21:53:51,652 [INFO] rag.vectorstore: Numpy store query: corpus=672 x 384, vec_dim=384
+2025-11-09 21:53:51,653 [INFO] rag.retriever: Top raw scores: 0.862, 0.862, 0.862, 0.862, 0.697
+2025-11-09 21:53:51,654 [INFO] rag.retriever: Retrieved 20 chunks (max_score=0.862)
+2025-11-09 21:53:51,656 [INFO] rag.retriever: Top raw scores: 0.345, 0.345, 0.345, 0.345, 0.130
+2025-11-09 21:53:51,658 [INFO] rag.retriever: Retrieved 20 chunks (max_score=0.345)
+2025-11-09 21:53:51,659 [INFO] rag.retriever: Hybrid RRF merged 20 dense + 20 lexical into 5
+2025-11-09 21:53:57,897 [INFO] __main__: Saved upload: C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf
+2025-11-09 21:53:57,916 [INFO] rag.ingestion: Page 1 of 1761047429697.pdf has 1832 chars
+2025-11-09 21:53:57,921 [INFO] rag.ingestion: Page 2 of 1761047429697.pdf has 2186 chars
+2025-11-09 21:53:57,924 [INFO] rag.ingestion: Page 3 of 1761047429697.pdf has 1850 chars
+2025-11-09 21:53:57,931 [INFO] rag.ingestion: Page 4 of 1761047429697.pdf has 2036 chars
+2025-11-09 21:53:57,937 [INFO] rag.ingestion: Page 5 of 1761047429697.pdf has 1630 chars
+2025-11-09 21:53:57,945 [INFO] rag.ingestion: Page 6 of 1761047429697.pdf has 1665 chars
+2025-11-09 21:53:57,949 [INFO] rag.ingestion: Page 7 of 1761047429697.pdf has 1566 chars
+2025-11-09 21:53:57,954 [INFO] rag.ingestion: Page 8 of 1761047429697.pdf has 1362 chars
+2025-11-09 21:53:57,958 [INFO] rag.ingestion: Page 9 of 1761047429697.pdf has 1611 chars
+2025-11-09 21:53:57,964 [INFO] rag.ingestion: Page 10 of 1761047429697.pdf has 1734 chars
+2025-11-09 21:53:57,970 [INFO] rag.ingestion: Page 11 of 1761047429697.pdf has 1789 chars
+2025-11-09 21:53:57,973 [INFO] rag.ingestion: Page 12 of 1761047429697.pdf has 924 chars
+2025-11-09 21:53:57,975 [INFO] rag.ingestion: Extracted text from C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf (12 pages)
+2025-11-09 21:53:57,979 [INFO] rag.chunking: Document 1761047429697.pdf page 1: 34 paragraphs -> 1 chunks
+2025-11-09 21:53:57,981 [INFO] rag.chunking: Document 1761047429697.pdf page 2: 40 paragraphs -> 1 chunks
+2025-11-09 21:53:57,984 [INFO] rag.chunking: Document 1761047429697.pdf page 3: 34 paragraphs -> 1 chunks
+2025-11-09 21:53:57,985 [INFO] rag.chunking: Document 1761047429697.pdf page 4: 38 paragraphs -> 1 chunks
+2025-11-09 21:53:57,986 [INFO] rag.chunking: Document 1761047429697.pdf page 5: 34 paragraphs -> 1 chunks
+2025-11-09 21:53:57,987 [INFO] rag.chunking: Document 1761047429697.pdf page 6: 43 paragraphs -> 1 chunks
+2025-11-09 21:53:57,988 [INFO] rag.chunking: Document 1761047429697.pdf page 7: 39 paragraphs -> 1 chunks
+2025-11-09 21:53:57,988 [INFO] rag.chunking: Document 1761047429697.pdf page 8: 40 paragraphs -> 1 chunks
+2025-11-09 21:53:57,989 [INFO] rag.chunking: Document 1761047429697.pdf page 9: 36 paragraphs -> 1 chunks
+2025-11-09 21:53:57,991 [INFO] rag.chunking: Document 1761047429697.pdf page 10: 35 paragraphs -> 1 chunks
+2025-11-09 21:53:57,995 [INFO] rag.chunking: Document 1761047429697.pdf page 11: 36 paragraphs -> 1 chunks
+2025-11-09 21:53:57,999 [INFO] rag.chunking: Document 1761047429697.pdf page 12: 18 paragraphs -> 1 chunks
+2025-11-09 21:53:58,000 [INFO] rag.chunking: Total chunks created for 1761047429697.pdf: 12
+2025-11-09 21:53:58,014 [INFO] rag.chunking: Hybrid chunking created 12 coarse + 156 fine = 168 unique chunks for 1761047429697.pdf
+2025-11-09 21:54:02,417 [INFO] rag.vectorstore: TF-IDF index built with 840 documents and 2761 terms
+2025-11-09 21:54:02,561 [INFO] __main__: Ingested 1761047429697.pdf: 168 chunks
+2025-11-09 21:54:08,092 [INFO] __main__: Saved upload: C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf
+2025-11-09 21:54:08,110 [INFO] rag.ingestion: Page 1 of 1761047429697.pdf has 1832 chars
+2025-11-09 21:54:08,120 [INFO] rag.ingestion: Page 2 of 1761047429697.pdf has 2186 chars
+2025-11-09 21:54:08,128 [INFO] rag.ingestion: Page 3 of 1761047429697.pdf has 1850 chars
+2025-11-09 21:54:08,132 [INFO] rag.ingestion: Page 4 of 1761047429697.pdf has 2036 chars
+2025-11-09 21:54:08,135 [INFO] rag.ingestion: Page 5 of 1761047429697.pdf has 1630 chars
+2025-11-09 21:54:08,142 [INFO] rag.ingestion: Page 6 of 1761047429697.pdf has 1665 chars
+2025-11-09 21:54:08,146 [INFO] rag.ingestion: Page 7 of 1761047429697.pdf has 1566 chars
+2025-11-09 21:54:08,149 [INFO] rag.ingestion: Page 8 of 1761047429697.pdf has 1362 chars
+2025-11-09 21:54:08,152 [INFO] rag.ingestion: Page 9 of 1761047429697.pdf has 1611 chars
+2025-11-09 21:54:08,155 [INFO] rag.ingestion: Page 10 of 1761047429697.pdf has 1734 chars
+2025-11-09 21:54:08,160 [INFO] rag.ingestion: Page 11 of 1761047429697.pdf has 1789 chars
+2025-11-09 21:54:08,162 [INFO] rag.ingestion: Page 12 of 1761047429697.pdf has 924 chars
+2025-11-09 21:54:08,163 [INFO] rag.ingestion: Extracted text from C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf (12 pages)
+2025-11-09 21:54:08,166 [INFO] rag.chunking: Document 1761047429697.pdf page 1: 34 paragraphs -> 1 chunks
+2025-11-09 21:54:08,167 [INFO] rag.chunking: Document 1761047429697.pdf page 2: 40 paragraphs -> 1 chunks
+2025-11-09 21:54:08,176 [INFO] rag.chunking: Document 1761047429697.pdf page 3: 34 paragraphs -> 1 chunks
+2025-11-09 21:54:08,180 [INFO] rag.chunking: Document 1761047429697.pdf page 4: 38 paragraphs -> 1 chunks
+2025-11-09 21:54:08,182 [INFO] rag.chunking: Document 1761047429697.pdf page 5: 34 paragraphs -> 1 chunks
+2025-11-09 21:54:08,186 [INFO] rag.chunking: Document 1761047429697.pdf page 6: 43 paragraphs -> 1 chunks
+2025-11-09 21:54:08,189 [INFO] rag.chunking: Document 1761047429697.pdf page 7: 39 paragraphs -> 1 chunks
+2025-11-09 21:54:08,190 [INFO] rag.chunking: Document 1761047429697.pdf page 8: 40 paragraphs -> 1 chunks
+2025-11-09 21:54:08,191 [INFO] rag.chunking: Document 1761047429697.pdf page 9: 36 paragraphs -> 1 chunks
+2025-11-09 21:54:08,193 [INFO] rag.chunking: Document 1761047429697.pdf page 10: 35 paragraphs -> 1 chunks
+2025-11-09 21:54:08,195 [INFO] rag.chunking: Document 1761047429697.pdf page 11: 36 paragraphs -> 1 chunks
+2025-11-09 21:54:08,198 [INFO] rag.chunking: Document 1761047429697.pdf page 12: 18 paragraphs -> 1 chunks
+2025-11-09 21:54:08,199 [INFO] rag.chunking: Total chunks created for 1761047429697.pdf: 12
+2025-11-09 21:54:08,215 [INFO] rag.chunking: Hybrid chunking created 12 coarse + 156 fine = 168 unique chunks for 1761047429697.pdf
+2025-11-09 21:54:08,744 [INFO] __main__: Saved upload: C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf
+2025-11-09 21:54:08,839 [INFO] rag.ingestion: Page 1 of 1761047429697.pdf has 1832 chars
+2025-11-09 21:54:08,892 [INFO] rag.ingestion: Page 2 of 1761047429697.pdf has 2186 chars
+2025-11-09 21:54:08,921 [INFO] rag.ingestion: Page 3 of 1761047429697.pdf has 1850 chars
+2025-11-09 21:54:08,932 [INFO] rag.ingestion: Page 4 of 1761047429697.pdf has 2036 chars
+2025-11-09 21:54:08,954 [INFO] rag.ingestion: Page 5 of 1761047429697.pdf has 1630 chars
+2025-11-09 21:54:08,966 [INFO] rag.ingestion: Page 6 of 1761047429697.pdf has 1665 chars
+2025-11-09 21:54:08,979 [INFO] rag.ingestion: Page 7 of 1761047429697.pdf has 1566 chars
+2025-11-09 21:54:09,005 [INFO] rag.ingestion: Page 8 of 1761047429697.pdf has 1362 chars
+2025-11-09 21:54:09,034 [INFO] rag.ingestion: Page 9 of 1761047429697.pdf has 1611 chars
+2025-11-09 21:54:09,056 [INFO] rag.ingestion: Page 10 of 1761047429697.pdf has 1734 chars
+2025-11-09 21:54:09,081 [INFO] rag.ingestion: Page 11 of 1761047429697.pdf has 1789 chars
+2025-11-09 21:54:09,098 [INFO] rag.ingestion: Page 12 of 1761047429697.pdf has 924 chars
+2025-11-09 21:54:09,126 [INFO] rag.ingestion: Extracted text from C:\Users\u1197501\OneDrive - IQVIA\Documents\Rag\data\uploads\1761047429697.pdf (12 pages)
+2025-11-09 21:54:09,141 [INFO] rag.chunking: Document 1761047429697.pdf page 1: 34 paragraphs -> 1 chunks
+2025-11-09 21:54:09,153 [INFO] rag.chunking: Document 1761047429697.pdf page 2: 40 paragraphs -> 1 chunks
+2025-11-09 21:54:09,178 [INFO] rag.chunking: Document 1761047429697.pdf page 3: 34 paragraphs -> 1 chunks
+2025-11-09 21:54:09,189 [INFO] rag.chunking: Document 1761047429697.pdf page 4: 38 paragraphs -> 1 chunks
+2025-11-09 21:54:09,201 [INFO] rag.chunking: Document 1761047429697.pdf page 5: 34 paragraphs -> 1 chunks
+2025-11-09 21:54:09,215 [INFO] rag.chunking: Document 1761047429697.pdf page 6: 43 paragraphs -> 1 chunks
+2025-11-09 21:54:09,223 [INFO] rag.chunking: Document 1761047429697.pdf page 7: 39 paragraphs -> 1 chunks
+2025-11-09 21:54:09,231 [INFO] rag.chunking: Document 1761047429697.pdf page 8: 40 paragraphs -> 1 chunks
+2025-11-09 21:54:09,253 [INFO] rag.chunking: Document 1761047429697.pdf page 9: 36 paragraphs -> 1 chunks
+2025-11-09 21:54:09,278 [INFO] rag.chunking: Document 1761047429697.pdf page 10: 35 paragraphs -> 1 chunks
+2025-11-09 21:54:09,292 [INFO] rag.chunking: Document 1761047429697.pdf page 11: 36 paragraphs -> 1 chunks
+2025-11-09 21:54:09,325 [INFO] rag.chunking: Document 1761047429697.pdf page 12: 18 paragraphs -> 1 chunks
+2025-11-09 21:54:09,331 [INFO] rag.chunking: Total chunks created for 1761047429697.pdf: 12
+2025-11-09 21:54:09,382 [INFO] rag.chunking: Hybrid chunking created 12 coarse + 156 fine = 168 unique chunks for 1761047429697.pdf
+2025-11-09 21:54:19,194 [INFO] rag.vectorstore: TF-IDF index built with 1008 documents and 2761 terms
+2025-11-09 21:54:19,512 [INFO] __main__: Ingested 1761047429697.pdf: 168 chunks
+2025-11-09 21:54:20,153 [INFO] rag.vectorstore: TF-IDF index built with 1176 documents and 2761 terms
+2025-11-09 21:54:20,429 [INFO] __main__: Ingested 1761047429697.pdf: 168 chunks
+2025-11-09 21:54:20,511 [INFO] rag.vectorstore: Numpy store query: corpus=1176 x 384, vec_dim=384
+2025-11-09 21:54:20,517 [INFO] rag.retriever: Top raw scores: 0.878, 0.878, 0.878, 0.878, 0.878
+2025-11-09 21:54:20,519 [INFO] rag.retriever: Retrieved 20 chunks (max_score=0.878)
+2025-11-09 21:54:20,533 [INFO] rag.retriever: Top raw scores: 0.399, 0.399, 0.399, 0.399, 0.399
+2025-11-09 21:54:20,535 [INFO] rag.retriever: Retrieved 20 chunks (max_score=0.399)
+2025-11-09 21:54:20,538 [INFO] rag.retriever: Hybrid RRF merged 20 dense + 20 lexical into 5
